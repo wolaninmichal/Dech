@@ -1,0 +1,10 @@
+// Dech: the production app, published on the App Store.
+#include "Shared.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = $(DECH_BUNDLE_ID_BASE)
+INFOPLIST_KEY_CFBundleDisplayName = Dech
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon
+
+// Read at launch by AppEnvironment.
+DECH_ENVIRONMENT = prod
+DECH_API_BASE_URL = https:/$()/api.dech.example
