@@ -1,0 +1,10 @@
+// Dech Dev: the development app. Installs next to Dech and keeps its own data.
+#include "Shared.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = $(DECH_BUNDLE_ID_BASE).dev
+INFOPLIST_KEY_CFBundleDisplayName = Dech Dev
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon-Dev
+
+// Read at launch by AppEnvironment.
+DECH_ENVIRONMENT = dev
+DECH_API_BASE_URL = https:/$()/api-dev.dech.example

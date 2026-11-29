@@ -7,8 +7,19 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		8E367FBB30B4B7270087FF6E /* CompositionRoot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E367FBA30B4B7270087FF6E /* CompositionRoot.swift */; };
+		8E367FBE30B636820087FF6E /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = 8E367FBD30B636820087FF6E /* Domain */; };
+		8E367FC030B636870087FF6E /* Root in Frameworks */ = {isa = PBXBuildFile; productRef = 8E367FBF30B636870087FF6E /* Root */; };
+		8E367FC230B6368E0087FF6E /* Persistence in Frameworks */ = {isa = PBXBuildFile; productRef = 8E367FC130B6368E0087FF6E /* Persistence */; };
+		8E367FCD30B7B0410087FF6E /* CompositionRoot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E367FBA30B4B7270087FF6E /* CompositionRoot.swift */; };
+		8E367FCE30B7B0410087FF6E /* DechApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6933BA30B10D460047C5B9 /* DechApp.swift */; };
+		8E367FD030B7B0410087FF6E /* Persistence in Frameworks */ = {isa = PBXBuildFile; productRef = 8E367FCB30B7B0410087FF6E /* Persistence */; };
+		8E367FD130B7B0410087FF6E /* Root in Frameworks */ = {isa = PBXBuildFile; productRef = 8E367FCA30B7B0410087FF6E /* Root */; };
+		8E367FD230B7B0410087FF6E /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = 8E367FC930B7B0410087FF6E /* Domain */; };
+		8E367FD430B7B0410087FF6E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8E6933B830B10D460047C5B9 /* Assets.xcassets */; };
+		8E367FDF30B7B25B0087FF6E /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E367FDE30B7B25B0087FF6E /* AppEnvironment.swift */; };
+		8E367FE030B7B25B0087FF6E /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E367FDE30B7B25B0087FF6E /* AppEnvironment.swift */; };
 		8E6933BC30B10D460047C5B9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8E6933B830B10D460047C5B9 /* Assets.xcassets */; };
-		8E6933BD30B10D460047C5B9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6933B930B10D460047C5B9 /* ContentView.swift */; };
 		8E6933BE30B10D460047C5B9 /* DechApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6933BA30B10D460047C5B9 /* DechApp.swift */; };
 		8E6933C130B10D480047C5B9 /* DechTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6933BF30B10D480047C5B9 /* DechTests.swift */; };
 		8E6933C430B10D4B0047C5B9 /* DechUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6933C230B10D4B0047C5B9 /* DechUITests.swift */; };
@@ -34,8 +45,14 @@
 /* Begin PBXFileReference section */
 		8E02C2D830B1AE9C006C329D /* Networking */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Networking; sourceTree = "<group>"; };
 		8E367FB830B1B2DD0087FF6E /* Notifications */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Notifications; sourceTree = "<group>"; };
+		8E367FBA30B4B7270087FF6E /* CompositionRoot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionRoot.swift; sourceTree = "<group>"; };
+		8E367FD830B7B0410087FF6E /* Dech DEV.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Dech DEV.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E367FD930B7B1BC0087FF6E /* Dech.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Dech.xcconfig; sourceTree = "<group>"; };
+		8E367FDA30B7B1BC0087FF6E /* DechDev.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = DechDev.xcconfig; sourceTree = "<group>"; };
+		8E367FDB30B7B1BC0087FF6E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8E367FDC30B7B1BC0087FF6E /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Shared.xcconfig; sourceTree = "<group>"; };
+		8E367FDE30B7B25B0087FF6E /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
 		8E6933B830B10D460047C5B9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		8E6933B930B10D460047C5B9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		8E6933BA30B10D460047C5B9 /* DechApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DechApp.swift; sourceTree = "<group>"; };
 		8E6933BF30B10D480047C5B9 /* DechTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DechTests.swift; sourceTree = "<group>"; };
 		8E6933C230B10D4B0047C5B9 /* DechUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DechUITests.swift; sourceTree = "<group>"; };
@@ -49,9 +66,20 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		8E367FCF30B7B0410087FF6E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				8E367FD030B7B0410087FF6E /* Persistence in Frameworks */,
+				8E367FD130B7B0410087FF6E /* Root in Frameworks */,
+				8E367FD230B7B0410087FF6E /* Domain in Frameworks */,
+			);
+		};
 		8EB8F54530AA3068001BFF81 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				8E367FC230B6368E0087FF6E /* Persistence in Frameworks */,
+				8E367FC030B636870087FF6E /* Root in Frameworks */,
+				8E367FBE30B636820087FF6E /* Domain in Frameworks */,
 			);
 		};
 		8EB8F55230AA306B001BFF81 /* Frameworks */ = {
@@ -67,6 +95,24 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		8E367FBC30B636820087FF6E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8E367FDD30B7B1BC0087FF6E /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				8E367FD930B7B1BC0087FF6E /* Dech.xcconfig */,
+				8E367FDA30B7B1BC0087FF6E /* DechDev.xcconfig */,
+				8E367FDB30B7B1BC0087FF6E /* Info.plist */,
+				8E367FDC30B7B1BC0087FF6E /* Shared.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
 		8E6933B730B10D430047C5B9 /* Packages */ = {
 			isa = PBXGroup;
 			children = (
@@ -84,8 +130,9 @@
 			isa = PBXGroup;
 			children = (
 				8E6933B830B10D460047C5B9 /* Assets.xcassets */,
-				8E6933B930B10D460047C5B9 /* ContentView.swift */,
 				8E6933BA30B10D460047C5B9 /* DechApp.swift */,
+				8E367FBA30B4B7270087FF6E /* CompositionRoot.swift */,
+				8E367FDE30B7B25B0087FF6E /* AppEnvironment.swift */,
 			);
 			path = Dech;
 			sourceTree = "<group>";
@@ -109,10 +156,12 @@
 		8EB8F53F30AA3068001BFF81 = {
 			isa = PBXGroup;
 			children = (
+				8E367FDD30B7B1BC0087FF6E /* Config */,
 				8E6933BB30B10D460047C5B9 /* Dech */,
 				8E6933C030B10D480047C5B9 /* DechTests */,
 				8E6933C330B10D4B0047C5B9 /* DechUITests */,
 				8E6933B730B10D430047C5B9 /* Packages */,
+				8E367FBC30B636820087FF6E /* Frameworks */,
 				8EB8F54930AA3068001BFF81 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -123,6 +172,7 @@
 				8EB8F54830AA3068001BFF81 /* Dech.app */,
 				8EB8F55530AA306B001BFF81 /* DechTests.xctest */,
 				8EB8F55F30AA306B001BFF81 /* DechUITests.xctest */,
+				8E367FD830B7B0410087FF6E /* Dech DEV.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -130,6 +180,26 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		8E367FC830B7B0410087FF6E /* Dech DEV */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8E367FD530B7B0410087FF6E /* Build configuration list for PBXNativeTarget "Dech DEV" */;
+			buildPhases = (
+				8E367FCC30B7B0410087FF6E /* Sources */,
+				8E367FCF30B7B0410087FF6E /* Frameworks */,
+				8E367FD330B7B0410087FF6E /* Resources */,
+			);
+			buildRules = (
+			);
+			name = "Dech DEV";
+			packageProductDependencies = (
+				8E367FC930B7B0410087FF6E /* Domain */,
+				8E367FCA30B7B0410087FF6E /* Root */,
+				8E367FCB30B7B0410087FF6E /* Persistence */,
+			);
+			productName = Dech;
+			productReference = 8E367FD830B7B0410087FF6E /* Dech DEV.app */;
+			productType = "com.apple.product-type.application";
+		};
 		8EB8F54730AA3068001BFF81 /* Dech */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 8EB8F56730AA306B001BFF81 /* Build configuration list for PBXNativeTarget "Dech" */;
@@ -141,6 +211,11 @@
 			buildRules = (
 			);
 			name = Dech;
+			packageProductDependencies = (
+				8E367FBD30B636820087FF6E /* Domain */,
+				8E367FBF30B636870087FF6E /* Root */,
+				8E367FC130B6368E0087FF6E /* Persistence */,
+			);
 			productName = Dech;
 			productReference = 8EB8F54830AA3068001BFF81 /* Dech.app */;
 			productType = "com.apple.product-type.application";
@@ -221,11 +296,18 @@
 				8EB8F54730AA3068001BFF81 /* Dech */,
 				8EB8F55430AA306B001BFF81 /* DechTests */,
 				8EB8F55E30AA306B001BFF81 /* DechUITests */,
+				8E367FC830B7B0410087FF6E /* Dech DEV */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		8E367FD330B7B0410087FF6E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				8E367FD430B7B0410087FF6E /* Assets.xcassets in Resources */,
+			);
+		};
 		8EB8F54630AA3068001BFF81 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
@@ -245,11 +327,20 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		8E367FCC30B7B0410087FF6E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				8E367FCD30B7B0410087FF6E /* CompositionRoot.swift in Sources */,
+				8E367FCE30B7B0410087FF6E /* DechApp.swift in Sources */,
+				8E367FE030B7B25B0087FF6E /* AppEnvironment.swift in Sources */,
+			);
+		};
 		8EB8F54430AA3068001BFF81 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
-				8E6933BD30B10D460047C5B9 /* ContentView.swift in Sources */,
+				8E367FBB30B4B7270087FF6E /* CompositionRoot.swift in Sources */,
 				8E6933BE30B10D460047C5B9 /* DechApp.swift in Sources */,
+				8E367FDF30B7B25B0087FF6E /* AppEnvironment.swift in Sources */,
 			);
 		};
 		8EB8F55130AA306B001BFF81 /* Sources */ = {
@@ -280,6 +371,72 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		8E367FD630B7B0410087FF6E /* Debug configuration for PBXNativeTarget "Dech DEV" */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8E367FDA30B7B1BC0087FF6E /* DechDev.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Dech Dev";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8E367FD730B7B0410087FF6E /* Release configuration for PBXNativeTarget "Dech DEV" */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8E367FDA30B7B1BC0087FF6E /* DechDev.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Dech Dev";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		8EB8F56530AA306B001BFF81 /* Debug configuration for PBXProject "Dech" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -401,6 +558,7 @@
 		};
 		8EB8F56830AA306B001BFF81 /* Debug configuration for PBXNativeTarget "Dech" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8E367FD930B7B1BC0087FF6E /* Dech.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -419,7 +577,6 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = org.Dech;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -433,6 +590,7 @@
 		};
 		8EB8F56930AA306B001BFF81 /* Release configuration for PBXNativeTarget "Dech" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8E367FD930B7B1BC0087FF6E /* Dech.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -451,7 +609,6 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = org.Dech;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -546,6 +703,14 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		8E367FD530B7B0410087FF6E /* Build configuration list for PBXNativeTarget "Dech DEV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E367FD630B7B0410087FF6E /* Debug configuration for PBXNativeTarget "Dech DEV" */,
+				8E367FD730B7B0410087FF6E /* Release configuration for PBXNativeTarget "Dech DEV" */,
+			);
+			defaultConfigurationName = Release;
+		};
 		8EB8F54330AA3068001BFF81 /* Build configuration list for PBXProject "Dech" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -579,6 +744,33 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8E367FBD30B636820087FF6E /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+		8E367FBF30B636870087FF6E /* Root */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Root;
+		};
+		8E367FC130B6368E0087FF6E /* Persistence */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Persistence;
+		};
+		8E367FC930B7B0410087FF6E /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+		8E367FCA30B7B0410087FF6E /* Root */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Root;
+		};
+		8E367FCB30B7B0410087FF6E /* Persistence */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Persistence;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8EB8F54030AA3068001BFF81 /* Project object */;
 	validationLevel = 1;

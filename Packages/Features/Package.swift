@@ -4,6 +4,7 @@ import PackageDescription
 
 /// Dependencies shared by every feature target.
 let core: [Target.Dependency] = [
+    "Navigation",
     .product(name: "Domain", package: "Domain"),
     .product(name: "DesignSystem", package: "DesignSystem"),
 ]
@@ -26,6 +27,9 @@ let package = Package(
         .package(path: "../DesignSystem"),
     ],
     targets: [
+        // Shared
+        .target(name: "Navigation"),
+
         // Features
         .target(name: "Onboarding", dependencies: core),
         .target(name: "Home", dependencies: core),
@@ -37,10 +41,11 @@ let package = Package(
         ),
 
         // Tests
-        .testTarget(name: "OnboardingTests", dependencies: ["Onboarding"] + testing),
+        .testTarget(name: "NavigationTests", dependencies: ["Navigation"]),
+        .testTarget(name: "OnboardingTests", dependencies: ["Onboarding", "Navigation"] + testing),
         .testTarget(name: "HomeTests", dependencies: ["Home"] + testing),
         .testTarget(name: "PlanTests", dependencies: ["Plan"] + testing),
         .testTarget(name: "SettingsTests", dependencies: ["Settings"] + testing),
-        .testTarget(name: "RootTests", dependencies: ["Root", "Onboarding"] + testing),
+        .testTarget(name: "RootTests", dependencies: ["Root", "Onboarding", "Navigation"] + testing),
     ]
 )
